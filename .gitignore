@@ -1,0 +1,9 @@
+.DS_Store
+.idea/
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+
+# Build output and local installers are never committed; installers are published as GitHub Releases.
+/dist/
